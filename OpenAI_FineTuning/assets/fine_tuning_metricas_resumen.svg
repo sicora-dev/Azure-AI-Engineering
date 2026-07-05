@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="200" viewBox="0 0 1440 200" role="img" aria-label="Resumen de métricas finales de fine tuning">
+  <rect width="1440" height="200" fill="#ffffff"/>
+  <rect x="8" y="16" width="698" height="180" rx="42" fill="#ffffff" stroke="#ececec" stroke-width="2"/>
+  <rect x="739" y="16" width="698" height="180" rx="42" fill="#ffffff" stroke="#ececec" stroke-width="2"/>
+  <text x="52" y="80" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#2b2b2b">Final train loss</text>
+  <text x="52" y="146" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700" fill="#222222">0.06</text>
+  <text x="781" y="80" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#2b2b2b">Final train mean token accuracy</text>
+  <text x="781" y="146" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="700" fill="#222222">0.99</text>
+</svg>

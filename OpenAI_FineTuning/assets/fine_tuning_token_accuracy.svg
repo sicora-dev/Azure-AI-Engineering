@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1380" height="760" viewBox="0 0 1380 760" role="img" aria-label="Curvas de token accuracy de entrenamiento y validación">
+  <rect width="1380" height="760" fill="#ffffff"/>
+  <rect x="8" y="6" width="1364" height="748" rx="42" fill="#ffffff" stroke="#eeeeee" stroke-width="2"/>
+  <text x="50" y="82" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#333333">Token accuracy</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#333333">
+    <text x="128" y="518">0</text>
+    <text x="128" y="400">0.4</text>
+    <text x="128" y="280">0.8</text>
+    <text x="128" y="160">1.2</text>
+  </g>
+  <g stroke="#e3e3e3" stroke-width="2">
+    <line x1="190" y1="510" x2="1295" y2="510"/>
+    <line x1="190" y1="390" x2="1295" y2="390"/>
+    <line x1="190" y1="270" x2="1295" y2="270"/>
+    <line x1="190" y1="150" x2="1295" y2="150"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#333333">
+    <text x="190" y="562">0</text>
+    <text x="395" y="562">50</text>
+    <text x="592" y="562">100</text>
+    <text x="806" y="562">150</text>
+    <text x="1015" y="562">200</text>
+    <text x="1228" y="562">250</text>
+  </g>
+  <text x="725" y="600" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#333333">Step</text>
+  <text x="112" y="336" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#333333" transform="rotate(-90 112 336)">Token accuracy</text>
+  <polyline fill="none" stroke="#5475f5" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"
+    points="200,367 220,360 240,352 260,344 280,336 300,326 320,316 340,306 360,298 380,290 400,282 420,274 440,266 460,258 480,252 500,246 520,240 540,235 560,230 580,224 600,218 620,212 640,206 660,200 680,196 700,192 720,188 740,184 760,180 780,176 800,173 820,170 840,168 860,166 880,164 900,162 920,159 940,157 960,155 980,153 1000,151 1020,149 1040,147 1060,145 1080,144 1100,143 1120,142 1140,141 1160,140 1180,139 1200,138 1220,137 1240,137 1260,136 1285,136"/>
+  <polyline fill="none" stroke="#b750cc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"
+    points="200,508 240,508 240,372 284,372 284,358 328,358 328,344 372,344 372,334 416,334 416,324 460,324 460,314 504,314 504,330 548,330 548,326 592,326 592,326 636,326 636,326 680,326 680,324 724,324 724,328 768,328 768,332 812,332 812,344 856,344 856,334 900,334 900,340 944,340 944,350 988,350 988,334 1032,334 1032,344 1076,344 1076,350 1120,350 1120,344 1164,344 1164,352 1208,352 1208,336 1252,336 1252,352 1290,352"/>
+  <polyline fill="none" stroke="#22a6a6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"
+    points="200,508 240,508 240,378 284,378 284,360 328,360 328,344 372,344 372,334 416,334 416,326 460,326 460,318 504,318 504,328 548,328 548,326 592,326 592,326 636,326 636,330 680,330 680,330 724,330 724,334 768,334 768,338 812,338 812,340 856,340 856,342 900,342 900,346 944,346 944,346 988,346 988,344 1032,344 1032,348 1076,348 1076,350 1120,350 1120,346 1164,346 1164,346 1208,346 1208,344 1252,344 1252,346 1290,346"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#333333">
+    <line x1="95" y1="660" x2="125" y2="660" stroke="#5475f5" stroke-width="4"/>
+    <text x="135" y="668">Train mean token accuracy</text>
+    <line x1="485" y1="660" x2="515" y2="660" stroke="#b750cc" stroke-width="4"/>
+    <text x="525" y="668">Valid mean token accuracy</text>
+    <line x1="802" y1="660" x2="832" y2="660" stroke="#22a6a6" stroke-width="4"/>
+    <text x="842" y="668">Full valid mean token accuracy</text>
+  </g>
+</svg>

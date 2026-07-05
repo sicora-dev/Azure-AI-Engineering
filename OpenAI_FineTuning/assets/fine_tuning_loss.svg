@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1380" height="760" viewBox="0 0 1380 760" role="img" aria-label="Curvas de loss de entrenamiento y validación">
+  <rect width="1380" height="760" fill="#ffffff"/>
+  <rect x="8" y="6" width="1364" height="748" rx="42" fill="#ffffff" stroke="#eeeeee" stroke-width="2"/>
+  <text x="50" y="82" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#333333">Loss</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#333333">
+    <text x="128" y="518">0</text>
+    <text x="128" y="400">1.5</text>
+    <text x="128" y="280">3</text>
+    <text x="128" y="160">4.5</text>
+  </g>
+  <g stroke="#e3e3e3" stroke-width="2">
+    <line x1="190" y1="510" x2="1310" y2="510"/>
+    <line x1="190" y1="390" x2="1310" y2="390"/>
+    <line x1="190" y1="270" x2="1310" y2="270"/>
+    <line x1="190" y1="150" x2="1310" y2="150"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#333333">
+    <text x="190" y="562">0</text>
+    <text x="395" y="562">50</text>
+    <text x="592" y="562">100</text>
+    <text x="806" y="562">150</text>
+    <text x="1015" y="562">200</text>
+    <text x="1228" y="562">250</text>
+  </g>
+  <text x="725" y="600" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#333333">Step</text>
+  <text x="112" y="335" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#333333" transform="rotate(-90 112 335)">Loss</text>
+  <polyline fill="none" stroke="#d65f22" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"
+    points="200,260 210,246 220,238 230,270 240,294 250,316 260,324 270,336 280,350 295,344 310,360 325,366 340,372 360,382 380,390 400,398 420,404 440,410 460,418 480,424 500,430 520,436 545,442 570,448 595,454 620,459 650,464 680,469 710,474 740,479 770,483 800,487 835,491 870,494 905,497 940,500 980,502 1020,504 1060,506 1100,507 1140,508 1180,508 1220,509 1260,509 1298,505"/>
+  <polyline fill="none" stroke="#b750cc" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"
+    points="200,508 240,508 240,284 286,284 286,324 334,324 334,346 382,346 382,362 430,362 430,372 480,372 480,382 528,382 528,386 570,374 612,374 612,386 655,386 655,374 698,374 698,370 742,370 742,354 785,354 785,336 828,336 828,308 870,308 870,318 912,318 912,302 954,302 954,292 996,292 996,286 1038,286 1038,310 1080,310 1080,294 1122,294 1122,224 1164,224 1164,218 1206,218 1206,214 1248,214 1248,202 1290,202 1290,236 1330,236"/>
+  <polyline fill="none" stroke="#e10098" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"
+    points="200,508 240,508 240,284 286,284 286,332 334,332 334,358 382,358 382,366 430,366 430,376 480,376 480,382 528,382 528,382 570,382 570,376 612,376 612,370 655,370 655,370 698,370 698,364 742,364 742,350 785,350 785,334 828,334 828,318 870,318 870,308 912,308 912,294 954,294 954,286 996,286 996,266 1038,266 1038,250 1080,250 1080,230 1122,230 1122,230 1164,230 1164,220 1206,220 1206,218 1248,218 1248,218 1290,218 1290,210 1330,210"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#333333">
+    <line x1="95" y1="660" x2="125" y2="660" stroke="#d65f22" stroke-width="4"/>
+    <text x="135" y="668">Train loss</text>
+    <line x1="272" y1="660" x2="302" y2="660" stroke="#b750cc" stroke-width="4"/>
+    <text x="312" y="668">Valid loss</text>
+    <line x1="448" y1="660" x2="478" y2="660" stroke="#e10098" stroke-width="4"/>
+    <text x="488" y="668">Full valid loss</text>
+  </g>
+</svg>
